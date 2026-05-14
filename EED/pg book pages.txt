@@ -1,0 +1,10 @@
+5.42 for threads (bolted joint)
+6.3 for curved beams 
+1.9 for material 
+7.140 for cotter
+7.139 for knuckle
+
+8.2 for module
+8.4 for gear
+8.50 for lewis form
+8.18
